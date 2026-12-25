@@ -25,12 +25,12 @@ export function FamilySection() {
           loading="lazy"
           decoding="async"
         />
-        <p className="patra-blessing" lang="hi">
-          ॥ श्री मोमाई माताय नमः ॥
+        <p className="patra-blessing patra-blessing-latin">
+          || Shree Momai Matay Namah ||
           <br />
-          ॥ श्री क्षेत्रपाल दादाय नमः ॥
+          || Shree Kshetrapal Daday Namah ||
           <br />
-          ॥ जय जलाराम ॥
+          || Jai Jalaram ||
         </p>
         <svg className="divider" aria-hidden="true">
           <use href="#div" />
